@@ -1,7 +1,7 @@
 {
 "version": 1,
 "descripcion": "Perfiles ya analizados por el LM Personalizado (una vez por perfil). clave = vanity LinkedIn normalizada. r=report_id s=score l=nivel n=nombre f=fecha 1er análisis i=intentos u=último intento o=origen",
-"actualizado": "2026-12-02T17:14:36Z",
+"actualizado": "2026-12-02T17:54:02Z",
 "perfiles": {
 "jmalmdvr": {
 "r": "ms93w85etdrjxvu",
@@ -4499,6 +4499,15 @@
 "s": 32,
 "l": "CV Pasivo",
 "n": "Joan",
+"f": "2026-12-02",
+"i": 1,
+"o": "run"
+},
+"jaconsultora": {
+"r": "joselyn-alexandra-valverde-barquero",
+"s": 17,
+"l": "Perfil Fantasma",
+"n": "Joselyn",
 "f": "2026-12-02",
 "i": 1,
 "o": "run"
