@@ -1,7 +1,7 @@
 {
 "version": 1,
 "descripcion": "Perfiles ya analizados por el LM Personalizado (una vez por perfil). clave = vanity LinkedIn normalizada. r=report_id s=score l=nivel n=nombre f=fecha 1er análisis i=intentos u=último intento o=origen",
-"actualizado": "2026-12-05T00:04:04Z",
+"actualizado": "2026-12-07T04:41:15Z",
 "perfiles": {
 "jmalmdvr": {
 "r": "ms93w85etdrjxvu",
@@ -4546,6 +4546,15 @@
 "l": "Autoridad Sin Sistema",
 "n": "José",
 "f": "2026-12-04",
+"i": 1,
+"o": "run"
+},
+"javier-roca-sarria": {
+"r": "javier-roca-sarria",
+"s": 25,
+"l": "CV disfrazado de perfil",
+"n": "Javier",
+"f": "2026-12-07",
 "i": 1,
 "o": "run"
 }
