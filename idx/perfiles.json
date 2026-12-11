@@ -1,7 +1,7 @@
 {
 "version": 1,
 "descripcion": "Perfiles ya analizados por el LM Personalizado (una vez por perfil). clave = vanity LinkedIn normalizada. r=report_id s=score l=nivel n=nombre f=fecha 1er análisis i=intentos u=último intento o=origen",
-"actualizado": "2026-12-10T13:41:23Z",
+"actualizado": "2026-12-11T14:05:37Z",
 "perfiles": {
 "jmalmdvr": {
 "r": "ms93w85etdrjxvu",
@@ -3868,8 +3868,9 @@
 "l": "CV con logo",
 "n": "Nestor",
 "f": "2026-11-15",
-"i": 1,
-"o": "run"
+"i": 2,
+"o": "run",
+"u": "2026-12-11"
 },
 "joaquinnavarrob": {
 "r": "joaquin-navarro",
