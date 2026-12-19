@@ -1,7 +1,7 @@
 {
 "version": 1,
 "descripcion": "Perfiles ya analizados por el LM Personalizado (una vez por perfil). clave = vanity LinkedIn normalizada. r=report_id s=score l=nivel n=nombre f=fecha 1er análisis i=intentos u=último intento o=origen",
-"actualizado": "2026-12-15T12:47:00Z",
+"actualizado": "2026-12-19T09:46:02Z",
 "perfiles": {
 "jmalmdvr": {
 "r": "ms93w85etdrjxvu",
@@ -4628,6 +4628,15 @@
 "l": "CV disfrazado de perfil",
 "n": "Natanael",
 "f": "2026-12-15",
+"i": 1,
+"o": "run"
+},
+"adolforamirez": {
+"r": "adolfo-ramirez-capitani",
+"s": 15,
+"l": "Perfil Fantasma",
+"n": "Adolfo",
+"f": "2026-12-19",
 "i": 1,
 "o": "run"
 }
