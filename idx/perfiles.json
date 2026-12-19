@@ -1,7 +1,7 @@
 {
 "version": 1,
 "descripcion": "Perfiles ya analizados por el LM Personalizado (una vez por perfil). clave = vanity LinkedIn normalizada. r=report_id s=score l=nivel n=nombre f=fecha 1er análisis i=intentos u=último intento o=origen",
-"actualizado": "2026-12-19T10:26:41Z",
+"actualizado": "2026-12-19T10:46:05Z",
 "perfiles": {
 "jmalmdvr": {
 "r": "ms93w85etdrjxvu",
@@ -4646,6 +4646,15 @@
 "s": 41,
 "l": "El Experto Invisible",
 "n": "Adolfo",
+"f": "2026-12-19",
+"i": 1,
+"o": "run"
+},
+"gabrielamenape": {
+"r": "gabriela-mena-p-rez",
+"s": 23,
+"l": "Perfil invisible",
+"n": "Gabriela",
 "f": "2026-12-19",
 "i": 1,
 "o": "run"
